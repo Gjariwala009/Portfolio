@@ -72,7 +72,7 @@ function applyTheme(theme) {
   localStorage.setItem("portfolio-theme", theme);
 }
 
-const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+const savedTheme = localStorage.getItem("portfolio-theme") || "light";
 applyTheme(savedTheme);
 
 themeToggle.addEventListener("click", () => {
