@@ -1,419 +1,397 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gavin Jariwala | Cybersecurity, Clinical Systems &amp; Software Engineering</title>
-  <meta name="description" content="Portfolio of Gavin Jariwala — Halifax-based Computer Science graduate (Dalhousie), CompTIA Security+ certified analyst, NSHA OPOR clinical systems specialist, and builder of AegisTriage." />
-  <meta property="og:title" content="Gavin Jariwala — Portfolio" />
-  <meta property="og:description" content="Cybersecurity, Clinical Systems (OPOR), Data Analytics, and Full-Stack Engineering projects from Halifax, NS." />
-  <meta property="og:type" content="website" />
+  <meta name="description" content="Portfolio and resume website of Gavin Jariwala — Dalhousie B.Sc. Computer Science graduate, CompTIA Security+ certified analyst, and NSHA OPOR clinical systems specialist." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark">GJ</span>
-        <span class="brand-name">Gavin Jariwala</span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#spotlight">AegisTriage</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills &amp; Certs</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
-          <span id="themeIcon">🌙</span>
-        </button>
-        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Toggle navigation menu">☰</button>
+  <!-- SECTION 1: WARM IVORY SPLIT HERO -->
+  <header class="cl-hero" id="top">
+    <div class="cl-container cl-hero-grid">
+      <div class="cl-hero-photo">
+        <figure class="cl-portrait-box">
+          <img src="assets/gavin-portrait.jpg" alt="Portrait of Gavin Jariwala" width="800" height="999" />
+        </figure>
+      </div>
+
+      <div class="cl-hero-text">
+        <h1>Gavin Jariwala</h1>
+        <p class="cl-hero-role">Cybersecurity, Clinical Systems &amp; Software Engineering</p>
+        <div class="cl-hero-cta">
+          <a href="#contact" class="cl-btn-black">Reach out</a>
+        </div>
+        <div class="cl-hero-resumes">
+          <a href="resumes/Gavin_Jariwala_Resume_Tech_Security.pdf" target="_blank" rel="noopener">Resume · Tech &amp; Security (PDF)</a>
+          <span aria-hidden="true">·</span>
+          <a href="resumes/Gavin_Jariwala_Resume_Business_Data.pdf" target="_blank" rel="noopener">Resume · Business &amp; Data (PDF)</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <div class="status-pill">
-              <span class="status-dot"></span>
-              Halifax, NS · Available Jan 2027
-            </div>
-            <h1>Gavin Jariwala</h1>
-            <p class="hero-subtitle">
-              Cybersecurity, Clinical Systems (<span class="accent-text">OPOR CIS</span>) &amp; Full-Stack Technologist
-            </p>
-            <p class="hero-summary">
-              Dalhousie University <strong>B.Sc. Computer Science</strong> graduate &amp; <strong>CompTIA Security+ (SY0-701)</strong> certified analyst with 10+ months supporting Nova Scotia’s province-wide Oracle Health / Cerner deployment at <strong>Nova Scotia Health (NSHA)</strong>. I build privacy-preserving security tools, production web apps, and high-integrity data systems.
-            </p>
-
-            <div class="cta-row">
-              <a href="#projects" class="btn btn-primary">Explore GitHub Projects</a>
-              <a href="resumes/Gavin_Jariwala_Resume_Tech_Security.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
-                Resume · Tech &amp; Security (PDF)
-              </a>
-              <a href="resumes/Gavin_Jariwala_Resume_Business_Data.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
-                Resume · Data &amp; Business Systems (PDF)
-              </a>
-              <button id="copyEmailHero" type="button" class="btn btn-ghost">Copy Email</button>
-            </div>
-          </div>
-
-          <div class="hero-portrait-wrap">
-            <figure class="portrait-frame">
-              <img src="assets/gavin-portrait.jpg" alt="Portrait of Gavin Jariwala" class="portrait-img" width="800" height="999" />
-              <figcaption class="portrait-caption">Halifax, Nova Scotia · B.Sc. CS · Security+</figcaption>
-            </figure>
-          </div>
+  <main>
+    <!-- SECTION 2: WHITE ABOUT ME + DOSSIER BOX -->
+    <section id="about" class="cl-band cl-white">
+      <div class="cl-container cl-about-grid">
+        <div class="cl-about-copy">
+          <h2 class="cl-h2">About Me</h2>
+          <p>
+            I am a Dalhousie University B.Sc. Computer Science graduate and CompTIA Security+ (SY0-701) certified analyst with 10+ months supporting Nova Scotia’s province-wide Oracle Health / Cerner CIS deployment at Nova Scotia Health (NSHA).
+          </p>
+          <p>
+            Specializing in clinical cutover operations, privacy governance (PHIA/PIPEDA), data quality audits, and full-stack software engineering, I build resilient systems that protect sensitive data while keeping workflows simple and accountable.
+          </p>
         </div>
 
-        <aside class="stats-strip" aria-label="Key highlights">
-          <div class="stat-item">
-            <span class="stat-value">10+ Mo</span>
-            <span class="stat-label">NSHA OPOR Cutover &amp; DOSS Operations</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">SY0-701</span>
-            <span class="stat-label">CompTIA Security+ Certified + PIAs</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">4 Live</span>
-            <span class="stat-label">Production Vercel Web &amp; AI Deployments</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-value">B.Sc. CS</span>
-            <span class="stat-label">Dalhousie + Cybersecurity &amp; Data Science Certs</span>
-          </div>
+        <aside class="cl-dossier-box" aria-label="Candidate profile summary">
+          <p class="cl-dossier-kicker">Profile Dossier</p>
+          <dl class="cl-dossier-list">
+            <div>
+              <dt>Location</dt>
+              <dd>Halifax, Nova Scotia · Available Jan 2027</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>B.Sc. Computer Science, Dalhousie (Jun 2025)</dd>
+            </div>
+            <div>
+              <dt>Certification</dt>
+              <dd>CompTIA Security+ (SY0-701) · Valid thru Sept 2029</dd>
+            </div>
+            <div>
+              <dt>Recent Tenure</dt>
+              <dd>NSHA OPOR Deployment &amp; DOSS (Feb – Dec 2026)</dd>
+            </div>
+            <div>
+              <dt>Current Upskill</dt>
+              <dd>Microsoft Power BI (PL-300 Prep Track)</dd>
+            </div>
+          </dl>
         </aside>
       </div>
     </section>
 
-    <!-- FEATURED SPOTLIGHT: AEGISTRIAGE -->
-    <section id="spotlight" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Flagship Project Spotlight</span>
-          <h2>AegisTriage — Privacy-Preserving Healthcare SOC Console</h2>
-          <p class="section-desc">
-            Zero-dependency Python security &amp; LLM triage architecture built so healthcare analysts can leverage AI without leaking patient Health Card Numbers (HCNs), clinician emails, or internal hospital IP topology under PIPEDA/PHIA.
-          </p>
+    <!-- SECTIONS 3 & 4: RELEVANT EXPERIENCE (30/70 SPLIT ON IVORY) -->
+    <section id="experience" class="cl-band cl-ivory">
+      <div class="cl-container cl-split-30-70">
+        <div class="cl-left-col">
+          <h2 class="cl-h2">Relevant Experience</h2>
         </div>
 
-        <div class="spotlight-card">
-          <div class="spotlight-top">
-            <div class="pipeline-tabs" role="tablist" aria-label="AegisTriage architecture stages">
-              <button class="stage-btn active" data-stage="1" type="button">01 · PII/PHI Scrubbing</button>
-              <button class="stage-btn" data-stage="2" type="button">02 · Threat Intel</button>
-              <button class="stage-btn" data-stage="3" type="button">03 · AI Triage + Fallback</button>
-              <button class="stage-btn" data-stage="4" type="button">04 · Local Re-Hydration</button>
-            </div>
-            <div class="spotlight-links">
-              <a href="https://ai-soc-triage.vercel.app" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Live App ↗</a>
-              <a href="https://github.com/Gjariwala009/ai-soc-triage" target="_blank" rel="noopener" class="btn btn-sm btn-secondary">GitHub Repo ↗</a>
-            </div>
-          </div>
-
-          <div class="stage-panel" id="stagePanel">
-            <div class="stage-meta">
-              <span class="mono-badge" id="stageModule">privacy_scrubber.py</span>
-              <h3 id="stageTitle">On-Premise Ephemeral Tokenization &amp; Prompt-Injection Quarantine</h3>
-              <p id="stageDesc">Masks clinician emails, Luhn-validated 10-digit Health Card Numbers (+ version codes), and RFC 1918 / CGNAT / IPv6 ULA subnets inside an in-memory vault while quarantining adversarial log injection payloads before anything leaves the perimeter.</p>
-            </div>
-            <pre class="code-box"><code id="stageCode">RAW LOG     : sshd[4821]: Failed login nurse.jane@hospital.ca (HCN: 9876543210) from 45.155.205.233 -> 10.0.0.15
-SANITIZED   : sshd[4821]: Failed login [EMAIL_1] (HCN: [HCN_1]) from 45.155.205.233 -> [INTERNAL_IP_1]</code></pre>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FILTERABLE GITHUB PROJECTS -->
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header-row">
-          <div>
-            <span class="eyebrow">Public Repositories &amp; Live Deployments</span>
-            <h2>GitHub Projects Showcase</h2>
-          </div>
-          <div class="filter-bar" role="group" aria-label="Filter projects by category">
-            <button class="filter-btn active" data-filter="all" type="button">All (9)</button>
-            <button class="filter-btn" data-filter="security-ai" type="button">Security &amp; AI</button>
-            <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack &amp; Live Apps</button>
-            <button class="filter-btn" data-filter="systems" type="button">Mobile, Backend &amp; Labs</button>
-          </div>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid">
-          <!-- 1. AegisTriage -->
-          <article class="project-card featured-border" data-category="security-ai">
-            <div class="card-top">
-              <span class="tag tag-sec">Security &amp; AI · Flagship</span>
-              <span class="year-badge">Nov 2026</span>
-            </div>
-            <h3>AegisTriage (ai-soc-triage)</h3>
-            <p>Privacy-preserving SOC log sanitization and AI triage console built in pure Python stdlib. Tokenizes PHI/PII locally, queries AbuseIPDB &amp; ip-api.com for public IPs, and outputs structured MITRE ATT&amp;CK assessments via Gemini 3 Flash with a rule-based fallback.</p>
-            <div class="tech-list">
-              <span>Python</span><span>Gemini 3 Flash</span><span>AbuseIPDB</span><span>MITRE ATT&amp;CK</span><span>PIPEDA/PHIA</span>
-            </div>
-            <div class="card-links">
-              <a href="https://ai-soc-triage.vercel.app" target="_blank" rel="noopener" class="link-primary">Live Demo ↗</a>
-              <a href="https://github.com/Gjariwala009/ai-soc-triage" target="_blank" rel="noopener" class="link-muted">Source Code ↗</a>
-            </div>
-          </article>
-
-          <!-- 2. FreeLLMAPI -->
-          <article class="project-card" data-category="security-ai">
-            <div class="card-top">
-              <span class="tag tag-ai">AI Infrastructure</span>
-              <span class="year-badge">Dec 2026</span>
-            </div>
-            <h3>FreeLLMAPI (FreeLLM-APi)</h3>
-            <p>Unified TypeScript OpenAI-compatible <code>/v1</code> API gateway aggregating 87 free LLM providers and 1,313 endpoints behind a single routed interface. Features encrypted API key storage and automated provider routing across chat, embeddings, image, and audio endpoints.</p>
-            <div class="tech-list">
-              <span>TypeScript</span><span>OpenAI /v1 API</span><span>Encrypted Keys</span><span>LLM Routing</span>
-            </div>
-            <div class="card-links">
-              <a href="https://github.com/Gjariwala009/FreeLLM-APi" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
-            </div>
-          </article>
-
-          <!-- 3. ISKCON Bus Service -->
-          <article class="project-card" data-category="fullstack">
-            <div class="card-top">
-              <span class="tag tag-web">Production Web App</span>
-              <span class="year-badge">Oct 2026</span>
-            </div>
-            <h3>ISKCON Halifax Devotee Shuttle</h3>
-            <p>Live Halifax community transit reservation platform managing 14-seater shuttle bookings to Upper Tantallon. Integrates one-step Zeffy checkout directly on the homepage alongside real-time Firebase seat tracking.</p>
-            <div class="tech-list">
-              <span>TypeScript</span><span>React</span><span>Firebase</span><span>Zeffy Ticketing</span>
-            </div>
-            <div class="card-links">
-              <a href="https://iskconsarathiservice.vercel.app" target="_blank" rel="noopener" class="link-primary">Live App ↗</a>
-              <a href="https://github.com/Gjariwala009/Iskcon-halifax-bus-service" target="_blank" rel="noopener" class="link-muted">Source Code ↗</a>
-            </div>
-          </article>
-
-          <!-- 4. Govindas Halifax -->
-          <article class="project-card" data-category="fullstack">
-            <div class="card-top">
-              <span class="tag tag-web">Production Web App</span>
-              <span class="year-badge">Nov 2026</span>
-            </div>
-            <h3>Govinda's Halifax Catering &amp; Kitchen</h3>
-            <p>Modern Next.js &amp; TypeScript web storefront built for Govinda's Halifax community kitchen and catering operations, focusing on clean menu discovery, responsive performance, and direct ordering workflows.</p>
-            <div class="tech-list">
-              <span>Next.js</span><span>React</span><span>TypeScript</span><span>Vercel</span>
-            </div>
-            <div class="card-links">
-              <a href="https://govindas-halifax.vercel.app" target="_blank" rel="noopener" class="link-primary">Live App ↗</a>
-              <a href="https://github.com/Gjariwala009/Govindas-halifax" target="_blank" rel="noopener" class="link-muted">Source Code ↗</a>
-            </div>
-          </article>
-
-          <!-- 5. ISKCON Halifax Website -->
-          <article class="project-card" data-category="fullstack">
-            <div class="card-top">
-              <span class="tag tag-web">Production Web App</span>
-              <span class="year-badge">Nov 2026</span>
-            </div>
-            <h3>ISKCON Halifax Community Portal</h3>
-            <p>Official multi-page React &amp; TypeScript portal for ISKCON Halifax featuring event schedules, volunteer outreach, and streamlined navigation via React Router.</p>
-            <div class="tech-list">
-              <span>TypeScript</span><span>React</span><span>React Router</span><span>Responsive UI</span>
-            </div>
-            <div class="card-links">
-              <a href="https://iskcon-halifax-website.vercel.app" target="_blank" rel="noopener" class="link-primary">Live App ↗</a>
-              <a href="https://github.com/Gjariwala009/iskcon-halifax-website" target="_blank" rel="noopener" class="link-muted">Source Code ↗</a>
-            </div>
-          </article>
-
-          <!-- 7. Splunk SIEM Homelab -->
-          <article class="project-card" data-category="security-ai">
-            <div class="card-top">
-              <span class="tag tag-sec">Cybersecurity Lab</span>
-              <span class="year-badge">Sep 2026</span>
-            </div>
-            <h3>Healthcare SOC &amp; Splunk SIEM Homelab</h3>
-            <p>Deployed Splunk Enterprise on Ubuntu Linux Server ingesting real-time audit logs over rsyslog (UDP 514). Simulated SSH brute-force attacks, wrote SPL threat-hunting queries, documented IR SOPs, and hardened endpoints with UFW &amp; MFA.</p>
-            <div class="tech-list">
-              <span>Splunk SIEM</span><span>SPL</span><span>Ubuntu Linux</span><span>UFW &amp; MFA</span><span>Incident Response</span>
-            </div>
-            <div class="card-links">
-              <a href="resumes/Gavin_Jariwala_Resume_Tech_Security.pdf" target="_blank" rel="noopener" class="link-muted">View in Security Resume ↗</a>
-            </div>
-          </article>
-
-          <!-- 8. NIST CSF / RBAC Audit -->
-          <article class="project-card" data-category="security-ai">
-            <div class="card-top">
-              <span class="tag tag-sec">GRC &amp; IAM Audit</span>
-              <span class="year-badge">Oct 2026</span>
-            </div>
-            <h3>Healthcare Privacy &amp; RBAC Compliance Audit</h3>
-            <p>Conducted a structured vulnerability &amp; governance assessment on a simulated clinical database against NIST CSF and Canadian PIPEDA, eliminating RBAC privilege creep, enforcing Least Privilege, and verifying AES-256 / TLS 1.3 controls.</p>
-            <div class="tech-list">
-              <span>NIST CSF</span><span>PIPEDA</span><span>RBAC / PoLP</span><span>Risk Assessment</span>
-            </div>
-            <div class="card-links">
-              <a href="resumes/Gavin_Jariwala_Resume_Business_Data.pdf" target="_blank" rel="noopener" class="link-muted">View in GRC / BA Resume ↗</a>
-            </div>
-          </article>
-
-          <!-- 9. WorkWorm -->
-          <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="tag tag-sys">Android Mobile</span>
-              <span class="year-badge">2024</span>
-            </div>
-            <h3>WorkWorm — Local Quick-Jobs Android App</h3>
-            <p>Native Java Android application built at Dalhousie University enabling users to discover, post, and claim short-term gig work in their immediate geographic area.</p>
-            <div class="tech-list">
-              <span>Java</span><span>Android SDK</span><span>Mobile UI</span><span>Agile Team</span>
-            </div>
-            <div class="card-links">
-              <a href="https://github.com/Gjariwala009/WorkWorm" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
-            </div>
-          </article>
-
-          <!-- 10. Bibliomania -->
-          <article class="project-card" data-category="systems">
-            <div class="card-top">
-              <span class="tag tag-sys">Web &amp; Database</span>
-              <span class="year-badge">2023</span>
-            </div>
-            <h3>Bibliomania — Online Book Marketplace</h3>
-            <p>Full-stack PHP and relational SQL web platform for buying, listing, and managing books with structured inventory workflows and user authentication.</p>
-            <div class="tech-list">
-              <span>PHP</span><span>MySQL</span><span>HTML/CSS</span><span>Full-Stack</span>
-            </div>
-            <div class="card-links">
-              <a href="https://github.com/Gjariwala009/Bibliomania" target="_blank" rel="noopener" class="link-primary">GitHub Repo ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Enterprise Impact</span>
-          <h2>Professional Experience</h2>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="timeline-card">
-              <div class="exp-header">
-                <div>
-                  <h3>OPOR Deployment &amp; Operations Support (DOSS / Clinical Cutover)</h3>
-                  <p class="exp-org">Nova Scotia Health Authority (NSHA) · One Person One Record · Halifax, NS</p>
-                </div>
-                <span class="date-pill">Feb 2026 – Dec 2026</span>
-              </div>
-              <ul class="exp-list">
-                <li><strong>Clinical Cutover &amp; Go-Live Readiness:</strong> Marshaled clinical cutover and operational readiness activities across NSH and IWK Health as part of the DOSS community for Nova Scotia's province-wide Oracle Health / Cerner CIS rollout.</li>
-                <li><strong>Data Quality &amp; Reconciliation:</strong> Executed multi-sheet Excel audits (XLOOKUP, Pivot Tables) and data reconciliations to resolve discrepancies and protect dataset integrity ahead of major Go-Live milestones.</li>
-                <li><strong>Tier 2/3 Triage &amp; CIS Modules:</strong> Completed formal <em>OPOR CIS Registration &amp; Scheduling</em> training; triaged application &amp; integration issues (Novari Health, Ocean Platform) through ServiceNow/Jira with infrastructure teams.</li>
-                <li><strong>Privacy &amp; Compliance:</strong> Collaborated with NSHA Privacy on <strong>Privacy Impact Assessments (PIAs)</strong> and audited workflows against PHIA/PIPEDA requirements.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot muted-dot"></div>
-            <div class="timeline-card">
-              <div class="exp-header">
-                <div>
-                  <h3>Earlier Customer Care, Intake &amp; Operations Roles</h3>
-                  <p class="exp-org">Neer Immigration (Front Desk) · Atlantic Superstore · Walmart Canada · Halifax, NS</p>
-                </div>
-                <span class="date-pill">2021 – 2024</span>
-              </div>
-              <p class="muted-copy">
-                3+ years of frontline customer service, immigration client intake coordination, scheduling support, and high-volume problem resolution alongside full-time Computer Science studies at Dalhousie University.
+        <div class="cl-right-col">
+          <article class="cl-exp-row">
+            <span class="cl-year">2026</span>
+            <div>
+              <h3 class="cl-role-title">OPOR Deployment &amp; Operations Support (DOSS / Clinical Cutover)</h3>
+              <p class="cl-org-name">Nova Scotia Health Authority (NSHA) · Feb 2026 – Dec 2026</p>
+              <p class="cl-entry-copy">
+                Marshaled clinical cutover and operational readiness activities across NSH and IWK Health as an integral member of the DOSS community for Nova Scotia’s province-wide Oracle Health / Cerner CIS rollout.
               </p>
             </div>
+          </article>
+
+          <hr class="cl-rule" />
+
+          <article class="cl-exp-row">
+            <span class="cl-year">2026</span>
+            <div>
+              <h3 class="cl-role-title">Clinical Data Quality, Tier 2/3 Triage &amp; Privacy Impact Assessments</h3>
+              <p class="cl-org-name">NSHA OPOR · Novari Health / Ocean Platform / PHIA &amp; PIPEDA</p>
+              <p class="cl-entry-copy">
+                Executed multi-sheet Excel reconciliations (XLOOKUP, Pivot Tables) to safeguard Go-Live dataset integrity, completed formal OPOR CIS Registration &amp; Scheduling training, triaged integration tickets via ServiceNow and Jira, and partnered with NSHA Privacy on Privacy Impact Assessments (PIAs).
+              </p>
+            </div>
+          </article>
+
+          <hr class="cl-rule" />
+
+          <article class="cl-exp-row">
+            <span class="cl-year">2021–2024</span>
+            <div>
+              <h3 class="cl-role-title">Front Desk, Client Intake &amp; Frontline Operations</h3>
+              <p class="cl-org-name">Neer Immigration · Atlantic Superstore · Walmart Canada · Halifax, NS</p>
+              <p class="cl-entry-copy">
+                Delivered 3+ years of immigration client intake coordination, documentation accuracy, scheduling support, and high-volume problem resolution alongside full-time Computer Science coursework at Dalhousie University.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION, CERTIFICATION & TRAINING (30/70 SPLIT ON WHITE) -->
+    <section id="education" class="cl-band cl-white">
+      <div class="cl-container cl-split-30-70">
+        <div class="cl-left-col">
+          <h2 class="cl-h2">Education, Certification &amp; Training</h2>
+        </div>
+
+        <div class="cl-right-col">
+          <div class="cl-edu-block">
+            <h3 class="cl-serif-entry">Bachelor of Science in Computer Science</h3>
+            <p class="cl-edu-meta">Dalhousie University, Halifax · <span class="cl-italic">June 2025</span></p>
+            <p class="cl-entry-copy">Undergraduate training across software systems, networks, algorithms, databases, and applied security engineering.</p>
+          </div>
+
+          <hr class="cl-rule" />
+
+          <div class="cl-edu-block">
+            <h3 class="cl-serif-entry">CompTIA Security+ (SY0-701)</h3>
+            <p class="cl-edu-meta">CompTIA · <span class="cl-italic">Valid through September 2029</span></p>
+            <p class="cl-entry-copy">Core competency in threat operations, IAM/RBAC architecture, vulnerability management, risk governance, and incident response.</p>
+          </div>
+
+          <hr class="cl-rule" />
+
+          <div class="cl-edu-subgrid">
+            <div>
+              <h3 class="cl-serif-entry">Dalhousie University Certificates</h3>
+              <p class="cl-edu-meta"><span class="cl-italic">2025</span></p>
+              <p class="cl-entry-copy">Completed specialized undergraduate certificates in <strong>Cybersecurity &amp; Network Management</strong> and <strong>Data Science &amp; Analytics</strong>.</p>
+            </div>
+            <div>
+              <h3 class="cl-serif-entry">OPOR CIS &amp; Power BI Training</h3>
+              <p class="cl-edu-meta"><span class="cl-italic">2026</span></p>
+              <p class="cl-entry-copy">Certified in <strong>OPOR CIS Registration &amp; Scheduling</strong> (NSHA) and currently completing the <strong>Microsoft Power BI (PL-300)</strong> track.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS & EDUCATION -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Capabilities &amp; Credentials</span>
-          <h2>Technical Stack, Certifications &amp; Education</h2>
+    <!-- SECTION 6: HARD SPLIT 30% IVORY / 70% WARM CHARCOAL SKILLS -->
+    <section id="skills" class="cl-skills-split">
+      <div class="cl-skills-left">
+        <div class="cl-skills-left-inner">
+          <h2 class="cl-h2">Skills &amp; Proficiencies</h2>
         </div>
+      </div>
 
-        <div class="skills-grid">
-          <div class="skill-panel">
+      <div class="cl-skills-right">
+        <div class="cl-skills-right-inner">
+          <div class="cl-skill-group">
             <h3>Security, IAM &amp; Governance</h3>
-            <ul>
-              <li><strong>CompTIA Security+ (SY0-701)</strong> — Valid thru Sept 2029</li>
-              <li>Splunk SIEM, SPL Threat Hunting, UFW / MFA Hardening</li>
-              <li>IAM, RBAC, Principle of Least Privilege (PoLP)</li>
-              <li>Privacy Impact Assessments (PIAs), PHIA, PIPEDA, NIST CSF</li>
-              <li>Wireshark, Nmap, MITRE ATT&amp;CK, AbuseIPDB</li>
-            </ul>
+            <div class="cl-skill-item">
+              <h4>SOC Operations &amp; SIEM Hunting</h4>
+              <p>Built Splunk SIEM homelab ingesting rsyslog audit telemetry, SPL threat-hunting queries, and UFW/MFA hardening.</p>
+            </div>
+            <div class="cl-skill-item">
+              <h4>Privacy Governance (PHIA / PIPEDA / NIST CSF)</h4>
+              <p>Collaborated on NSHA Privacy Impact Assessments and audited clinical RBAC controls against Least Privilege.</p>
+            </div>
+            <div class="cl-skill-item">
+              <h4>Threat Enrichment &amp; Sanitization</h4>
+              <p>Engineered Luhn HCN, clinician email, and RFC 1918 scrubbing ahead of AbuseIPDB and MITRE ATT&amp;CK classification.</p>
+            </div>
           </div>
 
-          <div class="skill-panel">
+          <div class="cl-skill-group">
             <h3>Engineering, Cloud &amp; Data</h3>
-            <ul>
-              <li><strong>Languages:</strong> Python, TypeScript, JavaScript, SQL, Java, Bash, PHP</li>
-              <li><strong>Web &amp; AI:</strong> React, Next.js, Firebase, REST APIs, Gemini 3 Flash</li>
-              <li><strong>Data &amp; BI:</strong> Microsoft Excel (XLOOKUP, Pivot Tables), MySQL Optimization, <strong>Power BI (PL-300 Prep)</strong></li>
-              <li><strong>Systems:</strong> Ubuntu Linux, Windows Server, Active Directory, Azure, ServiceNow, Jira, Git</li>
-            </ul>
-          </div>
-
-          <div class="skill-panel">
-            <h3>Education &amp; Specialized Training</h3>
-            <ul>
-              <li><strong>B.Sc. in Computer Science</strong> — Dalhousie University (June 2025)</li>
-              <li><strong>Certificate in Cybersecurity &amp; Network Management</strong> — Dalhousie (2025)</li>
-              <li><strong>Certificate in Data Science &amp; Analytics</strong> — Dalhousie (2025)</li>
-              <li><strong>OPOR CIS Registration &amp; Scheduling Training</strong> — NSHA (2026)</li>
-            </ul>
+            <div class="cl-skill-item">
+              <h4>Python, TypeScript, JavaScript &amp; SQL</h4>
+              <p>Shipped stateless Python security tools, OpenAI-compatible TypeScript gateways, Java Android apps, and MySQL backends.</p>
+            </div>
+            <div class="cl-skill-item">
+              <h4>React, Next.js &amp; Firebase</h4>
+              <p>Delivered 4 live Vercel web deployments serving community reservations, portals, and security triage consoles.</p>
+            </div>
+            <div class="cl-skill-item">
+              <h4>Data Quality &amp; BI (Excel · Power BI PL-300)</h4>
+              <p>Conducted multi-sheet XLOOKUP/Pivot reconciliations for Go-Live readiness and advancing Power BI analytics.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <div class="container contact-box">
-        <div>
-          <span class="eyebrow">Let's Connect</span>
-          <h2>Open to 2027 Opportunities Across Canada</h2>
-          <p class="section-desc">
-            Targeting <strong>Cybersecurity / SOC / IAM / GRC</strong>, <strong>Business Systems / Data / Clinical Informatics Analysis</strong>, and <strong>IT Support / SRE / Full-Stack</strong> roles in Halifax, Remote Canada, or relocation hubs.
-          </p>
+    <!-- SECTION 7: WHITE SELECTED WORKS 3-COLUMN SHARP GRID (9 PROJECTS) -->
+    <section id="projects" class="cl-band cl-white">
+      <div class="cl-container">
+        <div class="cl-works-head">
+          <h2 class="cl-h2">Selected Works</h2>
+          <div class="cl-filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" type="button">All (9)</button>
+            <button class="filter-btn" data-filter="security-ai" type="button">Security &amp; AI</button>
+            <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+            <button class="filter-btn" data-filter="systems" type="button">Mobile &amp; Systems</button>
+          </div>
         </div>
-        <div class="contact-actions">
-          <a href="mailto:gavinjariwala97@gmail.com" class="btn btn-primary">gavinjariwala97@gmail.com</a>
-          <a href="https://linkedin.com/in/gavinjariwala" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn ↗</a>
-          <a href="https://github.com/Gjariwala009" target="_blank" rel="noopener" class="btn btn-secondary">GitHub ↗</a>
+
+        <div class="cl-works-grid" id="projectsGrid">
+          <article class="project-card" data-category="security-ai">
+            <div class="cl-card-thumb cl-thumb-forest">
+              <span>SECURITY &amp; AI · FLAGSHIP</span>
+              <strong>AegisTriage SOC</strong>
+            </div>
+            <h3>AegisTriage (ai-soc-triage)</h3>
+            <p class="cl-card-year">Nov 2026</p>
+            <p class="cl-card-desc">Zero-dependency Python PII/PHI log scrubber, AbuseIPDB enricher, and Gemini 3 Flash MITRE ATT&amp;CK triage console.</p>
+            <div class="cl-card-links">
+              <a href="https://ai-soc-triage.vercel.app" target="_blank" rel="noopener">Live Demo ↗</a>
+              <a href="https://github.com/Gjariwala009/ai-soc-triage" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="security-ai">
+            <div class="cl-card-thumb cl-thumb-charcoal">
+              <span>AI INFRASTRUCTURE</span>
+              <strong>FreeLLMAPI /v1</strong>
+            </div>
+            <h3>FreeLLMAPI (FreeLLM-APi)</h3>
+            <p class="cl-card-year">Dec 2026</p>
+            <p class="cl-card-desc">Unified TypeScript OpenAI-compatible <code>/v1</code> gateway routing 87 providers and 1,313 endpoints with encrypted key storage.</p>
+            <div class="cl-card-links">
+              <a href="https://github.com/Gjariwala009/FreeLLM-APi" target="_blank" rel="noopener">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="cl-card-thumb cl-thumb-ivory">
+              <span>PRODUCTION WEB APP</span>
+              <strong>ISKCON Shuttle</strong>
+            </div>
+            <h3>ISKCON Halifax Devotee Shuttle</h3>
+            <p class="cl-card-year">Oct 2026</p>
+            <p class="cl-card-desc">14-seater transit reservation app combining React, TypeScript, Firebase seat tracking, and Zeffy checkout.</p>
+            <div class="cl-card-links">
+              <a href="https://iskconsarathiservice.vercel.app" target="_blank" rel="noopener">Live App ↗</a>
+              <a href="https://github.com/Gjariwala009/Iskcon-halifax-bus-service" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="cl-card-thumb cl-thumb-ivory">
+              <span>PRODUCTION WEB APP</span>
+              <strong>Govinda's Halifax</strong>
+            </div>
+            <h3>Govinda's Halifax Catering &amp; Kitchen</h3>
+            <p class="cl-card-year">Nov 2026</p>
+            <p class="cl-card-desc">Next.js and TypeScript storefront built for community kitchen discovery, menu browsing, and catering requests.</p>
+            <div class="cl-card-links">
+              <a href="https://govindas-halifax.vercel.app" target="_blank" rel="noopener">Live App ↗</a>
+              <a href="https://github.com/Gjariwala009/Govindas-halifax" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="cl-card-thumb cl-thumb-forest">
+              <span>PRODUCTION WEB APP</span>
+              <strong>Community Portal</strong>
+            </div>
+            <h3>ISKCON Halifax Community Portal</h3>
+            <p class="cl-card-year">Nov 2026</p>
+            <p class="cl-card-desc">Multi-page React &amp; TypeScript portal with event schedules, outreach navigation, and React Router architecture.</p>
+            <div class="cl-card-links">
+              <a href="https://iskcon-halifax-website.vercel.app" target="_blank" rel="noopener">Live App ↗</a>
+              <a href="https://github.com/Gjariwala009/iskcon-halifax-website" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="security-ai">
+            <div class="cl-card-thumb cl-thumb-charcoal">
+              <span>CYBERSECURITY LAB</span>
+              <strong>Splunk SIEM</strong>
+            </div>
+            <h3>Healthcare SOC &amp; Splunk SIEM Homelab</h3>
+            <p class="cl-card-year">Sep 2026</p>
+            <p class="cl-card-desc">Splunk Enterprise on Ubuntu ingesting rsyslog (UDP 514), SSH brute-force detection, SPL queries, and UFW/MFA hardening.</p>
+            <div class="cl-card-links">
+              <a href="resumes/Gavin_Jariwala_Resume_Tech_Security.pdf" target="_blank" rel="noopener">Security Resume ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="security-ai">
+            <div class="cl-card-thumb cl-thumb-ivory">
+              <span>GRC &amp; IAM AUDIT</span>
+              <strong>NIST / PIPEDA</strong>
+            </div>
+            <h3>Healthcare Privacy &amp; RBAC Compliance Audit</h3>
+            <p class="cl-card-year">Oct 2026</p>
+            <p class="cl-card-desc">Structured assessment of a simulated clinical database enforcing Least Privilege, RBAC cleanup, and AES-256 / TLS 1.3.</p>
+            <div class="cl-card-links">
+              <a href="resumes/Gavin_Jariwala_Resume_Business_Data.pdf" target="_blank" rel="noopener">Business Resume ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="cl-card-thumb cl-thumb-charcoal">
+              <span>ANDROID MOBILE</span>
+              <strong>WorkWorm App</strong>
+            </div>
+            <h3>WorkWorm — Local Quick-Jobs Android App</h3>
+            <p class="cl-card-year">2024</p>
+            <p class="cl-card-desc">Native Java Android application built at Dalhousie University for local short-term gig discovery and claiming.</p>
+            <div class="cl-card-links">
+              <a href="https://github.com/Gjariwala009/WorkWorm" target="_blank" rel="noopener">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="systems">
+            <div class="cl-card-thumb cl-thumb-forest">
+              <span>WEB &amp; DATABASE</span>
+              <strong>Bibliomania SQL</strong>
+            </div>
+            <h3>Bibliomania — Online Book Marketplace</h3>
+            <p class="cl-card-year">2023</p>
+            <p class="cl-card-desc">Full-stack PHP and relational MySQL marketplace featuring structured book inventory and user authentication.</p>
+            <div class="cl-card-links">
+              <a href="https://github.com/Gjariwala009/Bibliomania" target="_blank" rel="noopener">GitHub Repo ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: IVORY ENDORSEMENT ROW -->
+    <section id="endorsements" class="cl-band cl-ivory">
+      <div class="cl-container cl-endorse-row">
+        <div class="cl-endorse-badge" aria-hidden="true">
+          <span>DN</span>
+        </div>
+
+        <div class="cl-endorse-quote">
+          <blockquote>
+            “Ready to ride for anybody on the D&amp;O and DOSS teams—especially Gavin and the role he played marshaling clinical cutover activities and being an integral part of the DOSS community. I would no doubt support your career moves and vouch directly for your skills, experience, and professionalism.”
+          </blockquote>
+          <p class="cl-endorse-name">Doug Ngomsi</p>
+          <p class="cl-endorse-role">Engagement Director, OPOR Deployment &amp; Operations · Nova Scotia Health</p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© 2026 Gavin Jariwala · Halifax, Nova Scotia</span>
-      <span>Built without heavy frameworks · Ready for Security, Data &amp; Software teams</span>
+  <!-- SECTION 9: MATTE WARM CHARCOAL FOOTER -->
+  <footer id="contact" class="cl-footer">
+    <div class="cl-container cl-footer-inner">
+      <h2 class="cl-footer-title">Connect with me</h2>
+
+      <div class="cl-footer-details">
+        <p class="cl-footer-name">Gavin Jariwala</p>
+        <p><a href="mailto:gavinjariwala97@gmail.com">gavinjariwala97@gmail.com</a></p>
+        <p>Halifax, Nova Scotia · Canada</p>
+      </div>
+
+      <div class="cl-footer-resume">
+        <span>Find my resumes here:</span>
+        <a href="resumes/Gavin_Jariwala_Resume_Tech_Security.pdf" target="_blank" rel="noopener">Tech &amp; Security (PDF)</a>
+        <span>·</span>
+        <a href="resumes/Gavin_Jariwala_Resume_Business_Data.pdf" target="_blank" rel="noopener">Business &amp; Data (PDF)</a>
+      </div>
+
+      <div class="cl-footer-social">
+        <p class="cl-follow-label">Follow me on</p>
+        <div class="cl-social-icons">
+          <a href="https://linkedin.com/in/gavinjariwala" target="_blank" rel="noopener" class="cl-circle-icon" aria-label="LinkedIn">in</a>
+          <a href="https://github.com/Gjariwala009" target="_blank" rel="noopener" class="cl-circle-icon" aria-label="GitHub">GH</a>
+          <button id="copyEmailHero" type="button" class="cl-circle-icon" aria-label="Copy email address">@</button>
+        </div>
+      </div>
     </div>
   </footer>
 
