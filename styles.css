@@ -262,7 +262,7 @@ body {
   object-position: center top;
 }
 
-/* BAND 3: BURNT BRONZE 3-SHAPE STAGGERED SHOWCASE */
+/* BAND 3: BURNT BRONZE 3-SHAPE STAGGERED PHOTO COLLAGE */
 .wc-showcase {
   background: var(--bronze-band);
   padding: 5.5rem 0;
@@ -271,89 +271,71 @@ body {
 .wc-stagger-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  min-height: 470px;
+  gap: 2.25rem;
+  min-height: 520px;
 }
 
-.wc-shape {
-  padding: 2.4rem 1.85rem;
+.wc-photo-item {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  gap: 0.75rem;
 }
 
-.wc-shape-arch {
-  border-radius: 999px 999px 0 0;
+.wc-item-top {
   align-self: start;
-  min-height: 360px;
-  padding-top: 4.5rem;
 }
 
-.wc-shape-rect {
-  border-radius: 0;
-  align-self: stretch;
-  min-height: 440px;
+.wc-item-center {
+  align-self: center;
 }
 
-.wc-shape-u {
-  border-radius: 0 0 999px 999px;
+.wc-item-bottom {
   align-self: end;
-  min-height: 360px;
-  padding-bottom: 4.5rem;
 }
 
-.wc-shape-cream {
+.wc-photo-frame {
+  overflow: hidden;
   background: var(--ivory);
-  color: var(--ink);
+  width: 100%;
 }
 
-.wc-shape-olive {
-  background: var(--olive);
-  color: var(--ivory);
+.wc-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
-.wc-shape-kicker {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.78;
-  margin-bottom: 0.65rem;
+.wc-photo-arch {
+  border-radius: 999px 999px 0 0;
+  height: 360px;
 }
 
-.wc-shape h3 {
+.wc-photo-rect {
+  border-radius: 0;
+  height: 460px;
+}
+
+.wc-photo-rect img {
+  object-position: center 15%;
+}
+
+.wc-photo-u {
+  border-radius: 0 0 999px 999px;
+  height: 340px;
+}
+
+.wc-photo-u img {
+  object-position: center center;
+}
+
+.wc-photo-caption {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.6rem;
-  font-weight: 600;
-  line-height: 1.15;
-  margin-bottom: 0.75rem;
-}
-
-.wc-shape p {
-  font-size: 0.91rem;
-  line-height: 1.6;
-  margin-bottom: 1.25rem;
-  opacity: 0.92;
-}
-
-.wc-shape-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-}
-
-.wc-shape-cream .wc-shape-links a {
-  color: var(--bronze);
-  text-decoration: none;
-  border-bottom: 1px solid var(--rule-bronze);
-}
-
-.wc-shape-olive .wc-shape-links a {
+  font-size: 1.05rem;
   color: var(--ivory);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ochre);
+  text-align: center;
+  opacity: 0.92;
 }
 
 /* BAND 4: ARCHIVE OF 9 PROJECTS & CREDENTIALS */
@@ -723,11 +705,12 @@ body {
     justify-content: center;
   }
 
-  .wc-shape-arch,
-  .wc-shape-rect,
-  .wc-shape-u {
-    min-height: auto;
-    padding: 2.5rem 1.75rem;
+  .wc-photo-arch,
+  .wc-photo-rect,
+  .wc-photo-u {
+    height: 360px;
+    max-width: 340px;
+    margin: 0 auto;
   }
 
   .wc-footer-right {
