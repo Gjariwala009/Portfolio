@@ -169,6 +169,40 @@ body {
   margin-bottom: 1rem;
 }
 
+.cl-about-photo {
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--ivory);
+}
+
+.cl-about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0;
+}
+
+.cl-edu-photo {
+  margin-top: 1.75rem;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--ivory);
+  max-width: 240px;
+}
+
+.cl-edu-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 0;
+}
+
 .cl-dossier-box {
   border: 1px solid var(--ink);
   background: var(--ivory);
