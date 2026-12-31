@@ -1,0 +1,96 @@
+name: Portfolio CI/CD
+
+on:
+  push:
+    branches:
+      - dev
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  validate:
+    name: Validate Static Portfolio
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: node --check script.js
+
+      - name: Validate vercel.json, HTML links, and resume PDFs
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import sys
+
+          with open("vercel.json", "r", encoding="utf-8") as f:
+              json.load(f)
+          print("OK: vercel.json is valid JSON")
+
+          with open("index.html", "r", encoding="utf-8") as f:
+              html = f.read()
+
+          for marker in ("<!DOCTYPE html>", "<title>", "</html>"):
+              if marker.lower() not in html.lower():
+                  print(f"ERROR: Missing {marker} in index.html", file=sys.stderr)
+                  sys.exit(1)
+
+          refs = re.findall(r'(?:href|src)="([^"]+)"', html)
+          local_refs = [
+              r for r in refs
+              if not r.startswith(("http://", "https://", "mailto:", "tel:", "#", "data:"))
+          ]
+          for ref in sorted(set(local_refs)):
+              path = ref.split("?", 1)[0].split("#", 1)[0]
+              if not os.path.isfile(path) or os.path.getsize(path) == 0:
+                  print(f"ERROR: Missing or empty local asset referenced in index.html: {path}", file=sys.stderr)
+                  sys.exit(1)
+          print(f"OK: {len(set(local_refs))} unique local asset reference(s) verified")
+
+          expected_pdfs = [
+              "resumes/Gavin_Jariwala_Resume_Tech_Security.pdf",
+              "resumes/Gavin_Jariwala_Resume_Business_Data.pdf",
+          ]
+          for pdf in expected_pdfs:
+              if not os.path.isfile(pdf):
+                  print(f"ERROR: Missing resume PDF: {pdf}", file=sys.stderr)
+                  sys.exit(1)
+              with open(pdf, "rb") as f:
+                  header = f.read(5)
+              if header != b"%PDF-" or os.path.getsize(pdf) == 0:
+                  print(f"ERROR: Invalid PDF file: {pdf}", file=sys.stderr)
+                  sys.exit(1)
+          print(f"OK: {len(expected_pdfs)} resume PDF(s) verified")
+          PY
+
+  promote-to-main:
+    name: Merge dev into main
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/dev'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge dev into main and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main dev
+          git checkout -B main origin/main
+          git merge --no-edit origin/dev
+          git push origin main
