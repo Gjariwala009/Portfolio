@@ -13,9 +13,19 @@ jobs:
   validate:
     name: Validate Static Portfolio
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - name: Checkout repository (SHA-256)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          AUTH_HEADER=$(printf '%s' "x-access-token:${GH_TOKEN}" | base64 | tr -d '\n')
+          git init --object-format=sha256
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config "http.https://github.com/.extraheader" "AUTHORIZATION: basic ${AUTH_HEADER}"
+          git fetch --no-tags --depth=1 origin "${GITHUB_REF}"
+          git checkout --detach FETCH_HEAD
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -81,16 +91,17 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Merge dev into main and push
+      - name: Checkout, merge dev into main, and push (SHA-256)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          AUTH_HEADER=$(printf '%s' "x-access-token:${GH_TOKEN}" | base64 | tr -d '\n')
+          git init --object-format=sha256
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main dev
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config "http.https://github.com/.extraheader" "AUTHORIZATION: basic ${AUTH_HEADER}"
+          git fetch --no-tags origin main dev
           git checkout -B main origin/main
           git merge --no-edit origin/dev
           git push origin main
